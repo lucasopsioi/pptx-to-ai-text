@@ -7,6 +7,7 @@ COPY     PPT转AI文本.html
 COPY     launcher.py
 OVERLAY  LICENSE（docs-src 提供）
 OVERLAY  README.md（docs-src 提供）
+OVERLAY  samples/sample-business-review.pptx（docs-src 提供）
 RENAMED  README.md
 RENAMED  README.md -> README.zh.md（中文版保留，英文主README来自docs-src）
 
